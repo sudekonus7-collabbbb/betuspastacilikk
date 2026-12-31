@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim | Betüş Pastacılık</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="ust">
+      <a class="logo" href="index.html">Betüş Pastacılık<span>.</span></a>
+      <nav class="ana-menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımızda</a>
+		<a href="tasarimlar.html">Tasarımlarımız</a>
+        <a href="etkinlikler.html">Etkinliklerimiz</a>
+        <a href="iletisim.html" class="aktif" aria-current="page">İletişim</a>
+      </nav>
+      <button id="temaBtn" type="button">Tema değiştir</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="iki-sutun">
+      <div class="panel">
+        <h2>Sipariş &amp; Mesaj Formu</h2>
+        <form id="iletisimForm">
+          <label for="ad">Adınız</label>
+          <input id="ad" type="text" placeholder="Adınızı yazın" required>
+          <label for="mesaj">Sipariş Notu</label>
+          <textarea id="mesaj" rows="4" placeholder="Pasta, kurabiye veya tarih bilgisi..."></textarea>
+          <button type="submit">Mesajı Kontrol Et</button>
+        </form>
+		<p id="formSonuc"></p>
+        <p id="mesajSonuc" class="soluk"></p>
+      </div>
+
+      <div class="panel">
+        <h2>Hızlı Ulaşım</h2>
+        <p>Özel gün pastaları ve atölye kaydı için doğrudan ulaşabilirsiniz.</p>
+        <a class="buton" href="https://wa.me/905330310484" target="_blank">WhatsApp ile Sipariş Ver</a>
+        <br><br>
+        <a class="buton" href="https://instagram.com/betuspastacilik" target="_blank">Instagram: @betuspastacilik</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-altbilgi">
+    © 2026 Betüş Pastacılık • Instagram: @betuspastacilik
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="iletisim.js"></script>
+</body>
+</html>

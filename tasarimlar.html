@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Öne Çıkan Tasarımlarımız | Betüş Pastacılık</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .galeri-grid {
+      display: grid !important;
+      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+      gap: 16px !important;
+      align-items: start;
+    }
+    .galeri-grid .kart {
+      padding: 14px;
+      margin: 0;
+    }
+    .galeri-grid .kart img {
+      width: 100%;
+      height: auto;
+      max-height: 380px;
+      object-fit: contain;
+      border-radius: 12px;
+      display: block;
+    }
+    .galeri-grid .kart h3 {
+      font-size: 17px;
+      margin: 10px 0 4px;
+    }
+    .galeri-grid .kart p {
+      font-size: 13px;
+      margin: 0;
+    }
+    @media (max-width: 700px) {
+      .galeri-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="ust">
+      <a class="logo" href="index.html">Betüş Pastacılık<span>.</span></a>
+      <nav class="ana-menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimda.html">Hakkımızda</a>
+        <a href="tasarimlar.html" class="aktif" aria-current="page">Tasarımlarımız</a>
+        <a href="etkinlikler.html">Etkinliklerimiz</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <button id="temaBtn" type="button">Tema değiştir</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="etiket">ÖZEL TASARIM GALERİSİ</p>
+        <h1>El emeği, <span>Öne Çıkan Tasarımlarımız.</span></h1>
+        <p class="giris">Doğum günü, söz, nişan, düğün ve özel konseptler için kişiye özel hazırladığımız tasarımlar.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="galeri-grid">
+        <div class="kart">
+          <img src="fotograflar/yilbasi.jpeg" alt="Yılbaşı Pastası">
+          <h3>Yılbaşı Tasarımı</h3>
+          <p class="soluk">Yeni yıl sofralarına özel konsept.</p>
+        </div>
+
+        <div class="kart">
+          <img src="fotograflar/fenerbahcepasta.jpeg" alt="Fenerbahçe Pastası">
+          <h3>Taraftar Pastası</h3>
+          <p class="soluk">Takım renklerine özel kutlama pastası.</p>
+        </div>
+
+        <div class="kart">
+          <img src="fotograflar/bridepasta.jpeg" alt="Bride Pastası">
+          <h3>Bride Pastası</h3>
+          <p class="soluk">Bekarlığa veda ve söz kutlamalarına özel.</p>
+        </div>
+
+        <div class="kart">
+          <img src="fotograflar/cupcakebuket.jpeg" alt="Cupcake Buketi">
+          <h3>Cupcake Buketi</h3>
+          <p class="soluk">Hediye ve kutlamalar için çiçek konseptli buket.</p>
+        </div>
+
+        <div class="kart">
+          <img src="fotograflar/dogumgunu.jpeg" alt="Doğum Günü Pastası">
+          <h3>Doğum Günü Pastası</h3>
+          <p class="soluk">Kişiye özel renk ve yazı seçenekleriyle.</p>
+        </div>
+
+        <div class="kart">
+          <img src="fotograflar/arabapasta.jpeg" alt="Araba Konseptli Pasta">
+          <h3>Araba Konseptli Pasta</h3>
+          <p class="soluk">Çocuk doğum günleri için temalı tasarım.</p>
+        </div>
+
+        <div class="kart">
+          <img src="fotograflar/harrypotter.jpeg" alt="Harry Potter Pastası">
+          <h3>Harry Potter Konsept</h3>
+          <p class="soluk">Özel figürlü tematik pasta tasarımı.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-altbilgi">
+    © 2026 Betüş Pastacılık • Instagram: @betuspastacilik
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
